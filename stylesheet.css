@@ -1,0 +1,181 @@
+ * {
+     margin: 0;
+	 padding: 0;
+	 font-family: Arial, Helvetica, sans-serif;
+	 box-sizing: border-box;
+}
+
+:root {
+	 --light-blue: #9BAAC7;
+	 --brown: #A16F3F;
+	 --dark-brown: #613F26;
+	 --white: #FFFEF7;
+}
+
+html {
+	 font-size: 100%;
+}
+
+body {
+	 background-color: var(--white);
+}
+
+.hero-container {
+	 position: relative;
+	 color: var(--white);
+}
+
+.hero-image {
+	 background-image: url("montanha.jpg");
+	 height: 100vh;
+	 background-size: cover;
+	 background-position: center;
+	 width: 100%;
+	 display: block;
+}
+
+.hero-text {
+	 position: absolute;
+	 top: 35%;
+	 left: 50%;
+	 transform: translate(-50%, -50%);
+	 text-align: center;
+	 font-size: 1.5em;
+}
+
+.what-to-do-flexbox-container {
+	 display: flex;
+	 flex-wrap: wrap;
+	 margin: 5em auto;
+	 gap: 4em;
+	 justify-content: space-evenly;
+	 align-content: center;
+	 text-align: center;
+}
+
+.what-to-do-item {
+	 width: auto;
+	 color: var(--dark-brown);
+}
+
+.what-to-do-icon {
+	 width: 120px;
+	 margin: 0 auto;
+}
+
+.what-to-do-item p {
+	 font-size: 1.1em;
+	 width: 65%;
+	 margin: 0.7em auto;
+}
+
+.about-cabo-verde {
+	 margin: 10em auto;
+	 width: 80%;
+}
+
+.about-cabo-verde h2 {
+	 color: var(--brown);
+}
+
+.about-cabo-verde p {
+	 color: var(--dark-brown);
+}
+
+.island-info-flexbox-container {
+	 display: flex;
+	 flex-wrap: wrap;
+	 row-gap: 1.5em;
+	 column-gap: 0.7em;
+	 margin: 2em auto;
+}
+
+details {
+	 background-color: var(--brown);
+	 border-radius: 1em;
+}
+
+details summary {
+	 padding: 1em;
+	 color: var(--white);
+	 font-size: 1.2rem;
+}
+
+details p {
+	 padding: 0 2em 2em 2em;
+	 font-size: 1rem;
+}
+
+.descobre-mais-flexbox-container {
+	 margin: 0 auto;
+	 display: flex;
+	 flex-wrap: wrap;
+	 align-content: center;
+	 justify-content: center;
+	 gap: 2em;
+}
+
+.descobre-mais-flexbox-container p, .descobre-mais-flexbox-container img {
+	 align-self: center;
+}
+
+.descobre-mais-flexbox-container p {
+	 color: var(--brown);
+	 font-size: 2.5em;
+	 text-align: center;
+	 width: 40%;
+}
+
+.link {
+	 color: var(--light-blue);
+	 text-decoration: none;
+	 font-weight: bold;
+}
+
+.external-link-icon {
+	 width: 20px;
+	 vertical-align: top;
+}
+
+.map-image {
+	 width: 300px;
+}
+
+footer p {
+	 font-size: 0.9em;
+	 color: var(--dark-brown);
+	 text-align: center;
+	 margin-bottom: 0.5em;
+}
+
+
+
+@media (max-width: 688px) {
+	 .hero-text {
+		 font-size: 1.1em;
+	 }
+	 
+	  .island-info-flexbox-container {
+	 row-gap: 0.7em;
+	 column-gap: 0.3em;
+	 margin: 2em auto;
+     }
+	 
+	 details summary {
+		 font-size: 0.9rem;
+	 }
+	 
+	 .descobre-mais-flexbox-container p {
+	 width: 90%;
+	 font-size: 1.5em;
+     }
+	 
+	 .external-link-icon {
+	 width: 15px;
+	 vertical-align: top;
+     }
+	 
+	 footer p {
+	 font-size: 0.6em;
+     }
+}
